@@ -1,0 +1,82 @@
+{
+  "profile": {
+    "name": "Syed Ali Raza",
+    "role": "Agentic AI Developer",
+    "bio": "I am a student of GIAIC. Successfully completed Web Development and Python courses. Currently studying Agentic AI and building intelligent, modern web applications.",
+    "social": {
+      "github": "https://github.com/Syed-AliRaza005",
+      "linkedin": "#",
+      "email": "mailto:hello@example.com"
+    }
+  },
+  "education": [
+    {
+      "degree": "Intermediate",
+      "year": "2024",
+      "school": "Govt. Islamia Science College",
+      "field": "Pre-Engineering",
+      "grade": "B"
+    },
+    {
+      "degree": "Matriculation",
+      "year": "2022",
+      "school": "EABGBSS",
+      "field": "Computer Science",
+      "grade": "A"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Graphic Designing",
+      "institute": "NED University",
+      "year": "2024"
+    },
+    {
+      "name": "Generative AI",
+      "status": "In Progress",
+      "started": "2023"
+    },
+    {
+      "name": "C# Programming",
+      "institute": "JDC IT City",
+      "year": "2022"
+    }
+  ],
+  "skills": [
+    { "name": "HTML", "level": "80%" },
+    { "name": "CSS", "level": "70%" },
+    { "name": "Next.js", "level": "60%" },
+    { "name": "Python", "level": "Advanced" },
+    { "name": "OpenAI API", "level": "Advanced" },
+    { "name": "Agentic AI", "level": "Intermediate" }
+  ],
+  "projects": [
+    {
+      "title": "Scholarship Agent",
+      "description": "AI-powered scholarship recommendation system that helps students find relevant scholarships based on their profile and requirements using OpenAI and intelligent agents.",
+      "tags": ["Python", "OpenAI", "Agent", "Pydantic"],
+      "links": {
+        "demo": "https://github.com/Syed-AliRaza005/shcolarship_agent/tree/main/context",
+        "code": "https://github.com/Syed-AliRaza005/shcolarship_agent/tree/main/context"
+      }
+    },
+    {
+      "title": "Weather App",
+      "description": "Intelligent weather application with AI-powered insights and recommendations, providing detailed weather forecasts with personalized suggestions using OpenAI integration.",
+      "tags": ["Python", "OpenAI", "Agent", "Streamlit", "OpenWeatherMap"],
+      "links": {
+        "demo": "https://portfolio-sarh.vercel.app/weather-app-by-ar.streamlit.app/",
+        "code": "https://github.com/Syed-AliRaza005/weather"
+      }
+    },
+    {
+      "title": "Chef AI",
+      "description": "AI-powered culinary assistant that generates personalized recipes, cooking instructions, and meal planning suggestions based on available ingredients and dietary preferences.",
+      "tags": ["Python", "OpenAI", "Agent", "Chainlit"],
+      "links": {
+        "demo": "https://github.com/Syed-AliRaza005/Chef_AI",
+        "code": "https://github.com/Syed-AliRaza005/Chef_AI"
+      }
+    }
+  ]
+}
